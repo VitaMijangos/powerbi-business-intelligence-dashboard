@@ -110,21 +110,21 @@ The dashboard includes the following business KPIs:
 
 #  Features
 
-✔ Interactive filters by Year and Month
+ Interactive filters by Year and Month
 
-✔ KPI Cards
+ KPI Cards
 
-✔ Gauge Charts
+ Gauge Charts
 
-✔ Trend Analysis
+ Trend Analysis
 
-✔ Financial Performance Monitoring
+ Financial Performance Monitoring
 
-✔ Category Analysis
+ Category Analysis
 
-✔ Dynamic Tables
+ Dynamic Tables
 
-✔ Interactive Navigation
+ Interactive Navigation
 
 ---
 
